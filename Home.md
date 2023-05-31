@@ -110,10 +110,6 @@ Please follow the existing code style and conventions used in the project. Ensur
 
 Improvements to the documentation, including the wiki pages, are also highly appreciated. If you find any gaps or errors in the documentation, please open an issue or submit a pull request to help us improve it.
 
-#### Community Guidelines
-
-When participating in the AmiR-P3 community, please adhere to the project's [Code of Conduct](/CODE_OF_CONDUCT.md). Treat others with respect and create a welcoming environment for everyone.
-
 #### Non-Commercial Usage
 
 Please note that the AmiR-P3 repository is free for non-commercial usage only. If you intend to use the code or the pipeline for commercial purposes, please contact the project maintainers to discuss licensing options.
